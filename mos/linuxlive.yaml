@@ -1,0 +1,63 @@
+# MOs, made with the linuxlive.com wizard on 2026-12-11.
+# Build it in your own GitHub from https://github.com/Eric-Ness/linuxlive-distro (see README.md)
+schema_version: 1
+name: "MOs"
+version: "0.1"
+base: debian
+desktop: kde
+apps:
+  - firefox
+  - libreoffice
+  - vlc
+  - steam
+  - heroic
+  - discord
+  - vscode
+flathub:
+  - com.protonvpn.www
+branding:
+  wallpaper: assets/wallpaper.png
+  logo: assets/logo.png
+  accent_color: "#1565c0"
+  splash:
+    script: assets/splash/splash.script
+    images:
+      - assets/splash/fade01.png
+      - assets/splash/loop10.png
+      - assets/splash/loop04.png
+      - assets/splash/loop11.png
+      - assets/splash/pb.png
+      - assets/splash/loop06.png
+      - assets/splash/intro03.png
+      - assets/splash/loop12.png
+      - assets/splash/loop00.png
+      - assets/splash/fade00.png
+      - assets/splash/intro02.png
+      - assets/splash/loop01.png
+      - assets/splash/loop03.png
+      - assets/splash/loop13.png
+      - assets/splash/loop02.png
+      - assets/splash/intro00.png
+      - assets/splash/loop05.png
+      - assets/splash/loop09.png
+      - assets/splash/intro01.png
+      - assets/splash/intro04.png
+      - assets/splash/fade02.png
+      - assets/splash/loop07.png
+      - assets/splash/loop08.png
+settings:
+  dock:
+    - firefox
+    - steam
+    - heroic
+    - discord
+    - com.protonvpn.www
+# Your own additions. Scripts and repos run as root; read them before you share the distro.
+packages:
+  - htop
+  - git
+  - curl
+  - wget
+  - unzip
+  - p7zip-full
+  - fcitx5-unikey

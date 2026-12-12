@@ -1,0 +1,9 @@
+[Plymouth Theme]
+Name=Win11 PS5
+Description=PS5 ambient background with a Windows 11 logo
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/win11-ps5
+ScriptFile=/usr/share/plymouth/themes/win11-ps5/win11-ps5.script
+UseFirmwareBackground=false
